@@ -22,11 +22,11 @@
     "vue": "^3"
   },
   "dependencies": {
-    "@slidev/types": "^53.1.0"
+    "@slidev/types": "^53.2.1"
   },
   "devDependencies": {
-    "@slidev/cli": "^53.1.0",
-    "@slidev/client": "^53.1.0",
+    "@slidev/cli": "^53.2.1",
+    "@slidev/client": "^53.2.1",
     "playwright-chromium": "^1.65.1",
     "slidev-addon-swiss": "workspace:*"
   },
