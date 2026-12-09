@@ -27,7 +27,7 @@
   "devDependencies": {
     "@slidev/cli": "^53.2.1",
     "@slidev/client": "^53.2.1",
-    "playwright-chromium": "^1.65.1",
+    "playwright-chromium": "^1.65.2",
     "slidev-addon-swiss": "workspace:*"
   },
   "//": "Learn more: https://sli.dev/guide/write-theme.html",
